@@ -1,0 +1,12 @@
+[Unit]
+Description=VCS Tray - Git repository status monitor
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/vcs_tray
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

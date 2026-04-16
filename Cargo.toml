@@ -1,0 +1,33 @@
+[package]
+name = "vcs_tray"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# System tray
+tray-icon = "0.19"
+
+# GTK for event loop on Linux
+gtk = "0.18"
+
+# Git operations
+git2 = "0.20"
+
+# Directory walking
+walkdir = "2"
+
+# File system watching
+notify = "8"
+notify-debouncer-mini = "0.6"
+
+# Configuration
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+dirs = "6"
+
+# Logging
+log = "0.4"
+env_logger = "0.11"
+
+# Icon generation
+image = "0.25"
