@@ -37,6 +37,7 @@ impl TrayApp {
             .with_icon(icon)
             .build()
             .expect("Failed to create tray icon");
+        log::debug!("Built the tray_icon");
 
         TrayApp {
             _tray_icon: tray_icon,

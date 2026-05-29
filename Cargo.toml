@@ -1,14 +1,18 @@
 [package]
 name = "vcs_tray"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 
-[dependencies]
-# System tray
-tray-icon = "0.19"
+[package.metadata.bundle]
+name = "VCS Tray"
+identifier = "com.example.vcs-tray"
+icon = ["icons/icon.icns"]
+short_description = "Git repository status tray icon"
 
-# GTK for event loop on Linux
-gtk = "0.18"
+
+[dependencies]
+# System tray (cross-platform)
+tray-icon = "0.19"
 
 # Git operations
 git2 = "0.20"
@@ -31,3 +35,11 @@ env_logger = "0.11"
 
 # Icon generation
 image = "0.25"
+
+# For the event loop
+tao = "0.35.3"
+
+# GTK for event loop on Linux only
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.18"
+
